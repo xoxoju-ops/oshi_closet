@@ -43,11 +43,13 @@ _tools/lines.py                         行頭の禁則・最終行の1〜2文�
 | data-aff-slot | 現在のリンク先 | 用途 |
 | --- | --- | --- |
 | `usagi-gelatopique-ribbon` | USAGI ONLINE 商品ページ（PIQ0126F0147） | 公式商品ページ |
-| `rakuten-gelatopique-ribbon` | 楽天市場「ジェラートピケ リボン ロンT」検索 | 楽天の検索結果 |
-| `rakuten-gelatopique-brand` | Rakuten Fashion ジェラート ピケ ブランドページ | ブランド一覧 |
-| `rakuten-usagi-store` | 楽天市場 USAGI ONLINE 公式ストア | 公式ストア |
+| `rakuten-gelatopique-ribbon` | 楽天アフィリエイト（楽天市場「ジェラートピケ リボン ロンT」検索へ） | 楽天の検索結果 |
+| `rakuten-gelatopique-brand` | 楽天アフィリエイト（Rakuten Fashion ジェラート ピケ ブランドページへ） | ブランド一覧 |
+| `rakuten-usagi-store` | 楽天アフィリエイト（楽天市場 USAGI ONLINE 公式ストアへ） | 公式ストア |
 
 差し替え時は `rel="noopener sponsored"` を残してください。
+
+楽天アフィリエイトのID：`486257b3`（サイト「推しの愛用品ノート」を登録済み）。リンクは[楽天アフィリエイト](https://affiliate.rakuten.co.jp/)上部の「URLを入力してリンクを作成」で、リンクタイプ「リンクのみ」を選んで取得します（`hb.afl.rakuten.co.jp/hgc/...`）。
 
 ## 写真
 
