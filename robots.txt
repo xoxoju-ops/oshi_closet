@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# 404 はインデックスさせない（noindex 指定済み）
+Disallow: /404.html
+
+Sitemap: https://xoxoju-ops.github.io/oshi_closet/sitemap.xml
