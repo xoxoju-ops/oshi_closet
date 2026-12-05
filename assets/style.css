@@ -547,6 +547,32 @@ main{display:block;padding:clamp(16px,3vw,26px) 0 clamp(28px,5vw,44px)}
 }
 .cta__btns{display:grid;gap:8px}
 .cta__note{font-size:11.5px;line-height:1.7;color:var(--muted);margin-top:8px}
+/* ---------------------------------------------------------- rakuten product cards (楽天アフィリエイト 商品リンク) */
+.pick-cards{
+  margin-top:clamp(12px,2.5vw,18px);
+  background:linear-gradient(180deg,#fff9fa,#fff);
+  border:1px solid var(--pink-line);border-radius:var(--r-lg);
+  padding:14px 0 12px;
+}
+.pick-cards__head{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  margin:0 14px 4px;font-size:13.5px;line-height:1.6;color:var(--ink);
+}
+.pick-cards__head b{font-weight:700}
+.pick-cards__pr{
+  font-size:10px;font-weight:700;letter-spacing:.08em;color:#fff;
+  background:#c8586f;border-radius:4px;padding:1px 7px;line-height:1.7;
+}
+/* 楽天の生成HTMLは改変しない。外側で中央寄せ・折り返しだけを行う */
+.pick-cards__lead{margin:0 14px 10px;font-size:12px;line-height:1.75;color:var(--sub)}
+.pick-cards__grid{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:10px}
+.pick-cards__item{width:280px;max-width:100%;display:flex;justify-content:center}
+.pick-cards__item table{width:auto}
+.pick-cards__note{margin:10px 14px 0;font-size:11.5px;line-height:1.7;color:var(--muted)}
+@media (max-width:349px){
+  /* 320px 幅では記事本文の余白（左右18px）を外へ広げて 280px カードを収める */
+  .pick-cards{margin-inline:-16px;border-radius:0}
+}
 /* ---------------------------------------------------------- shop buttons */
 .shops{display:grid;gap:10px;margin-top:1.1em}
 .btn{
