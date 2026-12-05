@@ -9,6 +9,8 @@ TWICE をはじめとする K-POP アイドル・俳優が、番組や SNS で�
 ```
 index.html                              トップ
 articles/nayeon-gelatopique-pajama.html 第1回：TWICEナヨン×ジェラート ピケ
+articles/nayeon-mina-ep03-favorites.html 第2回：TWICEナヨン・ミナ『AT NAYEON's』EP.03
+articles/tao-tsuchiya-in-the-bag.html 第3回：土屋太鳳 VOGUE JAPAN「In The Bag」
 about.html                              運営者情報・編集方針・広告について
 privacy.html                            プライバシーポリシー
 404.html                                404（noindex）
@@ -46,6 +48,11 @@ _tools/lines.py                         行頭の禁則・最終行の1〜2文�
 | `rakuten-gelatopique-ribbon` | 楽天アフィリエイト（楽天市場「ジェラートピケ リボン ロンT」検索へ） | 楽天の検索結果 |
 | `rakuten-gelatopique-brand` | 楽天アフィリエイト（Rakuten Fashion ジェラート ピケ ブランドページへ） | ブランド一覧 |
 | `rakuten-usagi-store` | 楽天アフィリエイト（楽天市場 USAGI ONLINE 公式ストアへ） | 公式ストア |
+| `rakuten-tochigi-three` | 楽天アフィリエイト（THREE アドバンスド コンシーラーワンド） | 土屋太鳳 コンシーラー |
+| `rakuten-tochigi-masonpearson` | 楽天アフィリエイト（メイソン ピアソン ポケットブリッスル） | 土屋太鳳 ブラシ |
+| `rakuten-tochigi-tomford` | 楽天アフィリエイト（トム フォード ジャスミン ルージュ 50mL） | 土屋太鳳 香水 |
+| `rakuten-tochigi-shupatto` | 楽天アフィリエイト（マーナ シュパット 27L） | 土屋太鳳 エコバッグ |
+| `rakuten-tochigi-feiler` | 楽天アフィリエイト（フェイラー ハイジ ハンカチ） | 土屋太鳳 ハンカチ |
 
 差し替え時は `rel="noopener sponsored"` を残してください。
 

@@ -9,7 +9,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index.html', 'articles/nayeon-gelatopique-pajama.html', 'about.html', 'privacy.html', '404.html']
+PAGES = ['index.html', 'articles/tao-tsuchiya-in-the-bag.html', 'articles/nayeon-gelatopique-pajama.html', 'articles/nayeon-mina-ep03-favorites.html', 'about.html', 'privacy.html', '404.html']
 VPS = [(390, 844), (360, 800), (320, 720), (1280, 900)]
 
 MEASURE = """() => {

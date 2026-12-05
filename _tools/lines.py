@@ -9,7 +9,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index.html', 'articles/nayeon-gelatopique-pajama.html', 'about.html', 'privacy.html', '404.html']
+PAGES = ['articles/tao-tsuchiya-in-the-bag.html']
 
 JS = r"""() => {
   const out = [];
