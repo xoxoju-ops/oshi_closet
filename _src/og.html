@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;box-sizing:border-box}
+  body{
+    width:1200px;height:630px;overflow:hidden;
+    font-family:"Noto Sans JP",sans-serif;color:#3b3733;
+    background:
+      radial-gradient(90% 120% at 100% 0%, #fde7ee 0%, rgba(253,231,238,0) 60%),
+      radial-gradient(80% 120% at 0% 100%, #e9f6ef 0%, rgba(233,246,239,0) 55%),
+      #fbfaf8;
+    display:flex;flex-direction:column;justify-content:center;
+    padding:64px 76px;position:relative;
+  }
+  .dots{position:absolute;inset:0;background-image:radial-gradient(#f6c6d2 1.4px, transparent 1.4px);background-size:26px 26px;opacity:.35}
+  .top{display:flex;align-items:center;gap:16px;position:relative}
+  .mark{
+    width:64px;height:64px;border-radius:20px;display:grid;place-items:center;
+    background:linear-gradient(140deg,#f9b2c2,#ee7f96 60%,#e26680);color:#fff;
+    font-family:"Klee One",serif;font-size:30px;box-shadow:0 8px 22px rgba(233,126,148,.35);
+  }
+  .en{font-size:15px;letter-spacing:.28em;font-weight:700;color:#d9526d}
+  .jp{font-family:"Klee One",serif;font-size:27px}
+  h1{
+    position:relative;margin-top:34px;
+    font-family:"Klee One",serif;font-weight:600;font-size:60px;line-height:1.34;
+    letter-spacing:.01em;
+  }
+  h1 em{
+    font-style:normal;background:linear-gradient(transparent 66%, #ffdfe7 66%);
+  }
+  .sub{
+    position:relative;margin-top:22px;font-size:23px;line-height:1.7;color:#6e6863;
+  }
+  .pill{
+    position:relative;margin-top:30px;display:flex;gap:12px;flex-wrap:wrap;
+  }
+  .pill span{
+    font-size:17px;font-weight:700;color:#d9526d;background:#fff;
+    border:1.5px solid #f6c6d2;border-radius:999px;padding:7px 18px;
+  }
+  .pill span.mint{color:#2f8d63;border-color:#9ad8ba}
+</style>
+</head>
+<body>
+  <div class="dots"></div>
+  <div class="top">
+    <div class="mark">推</div>
+    <div>
+      <div class="en">OSHI PICKS</div>
+      <div class="jp">推しの愛用品ノート</div>
+    </div>
+  </div>
+  <h1>ナヨン パジャマは、<br><em>ジェラピケ</em>だった。</h1>
+  <p class="sub">TWICE『AT NAYEON&#39;s』EP.03 で、ミナに贈ったリボン柄セットアップ。<br>品番・価格・サイズを公式ページで確認してまとめました。</p>
+  <div class="pill">
+    <span>gelato pique</span>
+    <span>PIQ0126F0147</span>
+    <span class="mint">12,870円（税込）</span>
+  </div>
+</body>
+</html>
