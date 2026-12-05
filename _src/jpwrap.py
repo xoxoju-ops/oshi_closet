@@ -3,6 +3,9 @@
 
 Usage: python3 _src/jpwrap.py [files...]   (default: all *.html)
 Skips <script>, <style>, <title>, <textarea>, attributes, and existing .nw spans.
+
+注意: 片仮名の連続は 8 文字までだけ nowrap にする。長い nowrap の塊は iOS Safari で
+箱の幅を押し広げる（結論ボックスや記事カードからのはみ出し）原因になるため。
 """
 import re
 import sys
@@ -10,6 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 KATA = re.compile(r'[ァ-ヺー]{2,}')
+MAX_NW = 8
 SKIP_TAGS = {'script', 'style', 'title', 'textarea'}
 TAG_RE = re.compile(r'<[^>]+>')
 
@@ -17,7 +21,12 @@ TAG_RE = re.compile(r'<[^>]+>')
 def wrap_segment(text, enabled):
     if not enabled:
         return text
-    return KATA.sub(lambda m: f'<span class="nw">{m.group(0)}</span>', text)
+    # 8 文字（16.5px で約 132px）を超える片仮名は nowrap にしない。
+    # 長い nowrap の塊は iOS Safari で箱の幅を押し広げる原因になるため。
+    return KATA.sub(
+        lambda m: f'<span class="nw">{m.group(0)}</span>' if len(m.group(0)) <= MAX_NW else m.group(0),
+        text,
+    )
 
 
 def process(html):
