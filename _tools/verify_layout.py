@@ -7,7 +7,7 @@
 import asyncio, json, sys, threading, functools, http.server, socketserver
 from playwright.async_api import async_playwright
 ROOT="/workspace/work/oshi-closet-repo"; PORT=int(sys.argv[1]) if len(sys.argv)>1 else 8813
-PAGES=["index.html","about.html","privacy.html","404.html","articles/nayeon-gelatopique-pajama.html"]
+PAGES=["index.html","about.html","privacy.html","404.html","articles/nayeon-gelatopique-pajama.html","articles/nayeon-mina-ep03-favorites.html"]
 WIDTHS=[320,360,390,414,1280]
 
 def serve():
