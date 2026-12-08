@@ -907,3 +907,11 @@ main{display:block;padding:clamp(16px,3vw,26px) 0 clamp(28px,5vw,44px)}
 @media (prefers-reduced-motion:reduce){
   *{transition:none !important;scroll-behavior:auto !important}
 }
+
+
+/* ---- readability overrides 2026-12-08 ---- */
+body{font-size:15.5px;line-height:1.85}
+.article-body{font-size:15.5px;line-height:1.85}
+.article-body ul>li{line-height:1.8}
+.article-head__lead,.hero__lead{line-height:1.85}
+.verdict li,.box{line-height:1.85}
