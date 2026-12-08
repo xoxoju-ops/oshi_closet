@@ -915,3 +915,14 @@ body{font-size:15.5px;line-height:1.85}
 .article-body ul>li{line-height:1.8}
 .article-head__lead,.hero__lead{line-height:1.85}
 .verdict li,.box{line-height:1.85}
+
+
+/* picttext mobile fit 2026-12-08 */
+.picttext-wrap{max-width:100%;overflow-x:auto}
+.cta__btns>*{min-width:0}
+@media (max-width:720px){
+.picttext-wrap table{width:100%!important}
+.picttext-wrap td{display:block!important;width:auto!important}
+.picttext-wrap div{width:auto!important;max-width:100%!important}
+.picttext-wrap td img{margin:0 auto}
+}
