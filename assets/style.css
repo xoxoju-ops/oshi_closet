@@ -73,7 +73,9 @@ a:hover{text-decoration:underline}
 ul,ol{margin:0;padding:0;list-style:none}
 figure{margin:0}
 h1,h2,h3,h4,p,dl,dd,dt,table{margin:0}
-p,li,td,th,h1,h2,h3,.spec__val,.spec__key,.faq__q,.faq__a,.toc a,.hero__lead,.hero__note{text-wrap:pretty}
+/* text-wrap:pretty は使わない。iOS Safari(WebKit) では段落・見出しの行が
+   ボックス幅いっぱいまで伸びず（実測で85%前後）、カードの右側だけに
+   大きな余白ができる（2026-12-22 実機スクリーンショットで確認）。 */
 /* balance は「短い見出し・ボタン」だけに限定する。
    長い本文やリスト項目に balance をかけると、WebKit が行幅を内容幅で測ってしまい、
    親の箱（結論ボックス・記事カード）より横に広がる原因になる。 */
