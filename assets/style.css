@@ -724,6 +724,25 @@ main{display:block;padding:clamp(16px,3vw,26px) 0 clamp(28px,5vw,44px)}
 .btn--rakuten .btn__arrow{background:#fff;color:#b8503a}
 .btn--rakuten:hover{border-color:#e79e83;box-shadow:0 5px 14px rgba(200,88,111,.18)}
 
+/* ---------------------------------------------------------- amazon card (Amazonアソシエイト) */
+.amz-card{
+  margin-top:12px;
+  background:linear-gradient(180deg,#fbf8f1,#fff);
+  border:1px solid #d8cdb4;border-radius:var(--r-lg);
+  padding:12px 14px 10px;
+}
+.amz-card__head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 8px;font-size:13px;line-height:1.6;color:var(--ink)}
+.amz-card__head b{font-weight:700}
+.amz-card__pr{font-size:10px;font-weight:700;letter-spacing:.08em;color:#fff;background:#232f3e;border-radius:4px;padding:1px 7px;line-height:1.7}
+.amz-card__note{margin:8px 0 0;font-size:11.5px;line-height:1.7;color:var(--muted)}
+.btn--amazon{
+  background:linear-gradient(135deg,#fff8e8,#ffefd2);
+  border-color:#e0b05a;
+}
+.btn--amazon .btn__meta{color:#6d4a00}
+.btn--amazon .btn__arrow{background:#fff;color:#6d4a00}
+.btn--amazon:hover{border-color:#c9922f;box-shadow:0 5px 14px rgba(170,120,35,.18)}
+
 .shop-note{font-size:12.5px;line-height:1.8;color:var(--muted);margin-top:10px}
 .shop-sub{
   margin-top:10px;font-size:13px;line-height:1.8;text-align:center;
